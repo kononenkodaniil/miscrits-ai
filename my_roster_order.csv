@@ -1,0 +1,5 @@
+order,input_name,matched_name,matched_column,base_row_name,miscrit_id,element,rarity,hp_tier,hp_value,spd_tier,spd_value,ea_tier,ea_value,pa_tier,pa_value,ed_tier,ed_value,pd_tier,pd_value
+1,Foil Primordius,Foil Primordius,name_4,Foil Fossillia,227,Earth,Exotic,3,190.5,1,70.0,3,107.0,5,122.6,3,107.0,5,119.8
+2,Incineron,Incineron,name_4,Slithero,102,Fire,Common,2,176.0,1,70.0,3,107.0,2,91.0,3,107.0,5,119.8
+3,Stomprage,Stomprage,name_4,Rafiery,200,Fire,Rare,1,160.0,5,121.0,1,82.0,4,121.6,3,107.0,2,93.5
+4,Patriot,Patriot,name_4,Freedom,205,FireWind,Exotic,3,190.5,1,70.0,5,120.5,3,105.0,4,126.3,2,93.5

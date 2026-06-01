@@ -1,0 +1,33 @@
+recorded_at_utc,input_name,matched_variant_name,matched_column,base_row_name,miscrit_id,hp_tier,hp_value,spd_tier,spd_value,ea_tier,ea_value,pa_tier,pa_value,ed_tier,ed_value,pd_tier,pd_value,source,corrected_name,speed_color
+2026-02-28T00:26:52Z,Dark Wrro,Dark Warro,name_4,Dark Echino,83,2,179,2,77,2,90,1,84,4,128,5,119,screenshot,Dark Warro,red
+2026-02-28T00:32:13Z,freedom,Freedom,name,Freedom,205,3,192,1,85,5,109,3,108,4,144,2,92,screenshot,Freedom,green
+2026-02-28T00:32:50Z,Dischord,Dischord,name_4,Octavio,184,3,196,1,62,4,124,2,90,3,109,3,109,screenshot,Dischord,red
+2026-02-28T00:33:12Z,Foil Clobberilla,Foil Clobberilla,name_4,Foil Thundercracker,230,2,169,1,59,4,136,4,132,3,107,2,96,screenshot,Foil Clobberilla,red
+2026-02-28T00:33:41Z,Light Tuzee,Light Tuzee,name_4,Light Jack,525,3,187,1,65,2,95,2,94,5,118,5,120,screenshot,Light Tuzee,red
+2026-02-28T00:34:14Z,Michelangelus,Michelangelus,name_4,Da Windy,550,5,208,1,66,5,115,5,123,3,100,5,115,screenshot,Michelangelus,red
+2026-02-28T00:34:51Z,Lunako,Lunako,name,Lunako,585,3,192,2,78,5,114,1,88,3,105,3,101,screenshot,Lunako,red
+2026-02-28T00:35:18Z,Boo Minotorch,Boo Minotorch,name_4,Boo Blazertooth,618,3,187,1,69,4,129,2,91,3,105,5,121,screenshot,Boo Minotorch,red
+2026-02-28T00:35:43Z,Reaping Gourd,Reaping Gourd,name_4,Patchkin,70,5,202,1,60,5,117,3,102,5,126,2,99,screenshot,Reaping Gourd,red
+2026-02-28T00:36:14Z,Mineram,Mineram,name_4,Craggy,39,3,181,2,104,1,86,5,120,2,94,3,99,screenshot,Mineram,green
+2026-02-28T00:36:41Z,Primordius,Primordius,name_4,Fossillia,43,3,192,2,96,1,81,5,114,3,105,3,108,screenshot,Primordius,green
+2026-02-28T00:37:05Z,Miraca,Miraca,name_4,Bloomple,121,3,186,3,107,5,125,1,86,3,105,3,98,screenshot,Miraca,green
+2026-02-28T00:37:29Z,Tesladon,Tesladon,name_4,Zaptor,138,3,190,3,101,5,115,2,99,1,81,2,98,screenshot,Tesladon,green
+2026-02-28T00:37:56Z,Kinginrin,Kinginrin,name_4,Pollifog,155,2,176,4,123,5,121,1,83,3,107,1,84,screenshot,Kinginrin,green
+2026-02-28T00:38:24Z,Chiroptera,Chiroptera,name_4,Felis,156,2,175,2,96,2,94,5,119,2,96,3,101,screenshot,Chiroptera,green
+2026-02-28T00:38:50Z,Stomprage,Stomprage,name_4,Rafiery,200,1,160,5,117,1,82,4,135,3,108,2,90,screenshot,Stomprage,green
+2026-02-28T00:39:12Z,Rivett,Rivett,name_4,Auger,378,5,200,5,118,1,82,5,116,1,90,1,81,screenshot,Rivett,green
+2026-02-28T00:39:38Z,Light Coyver,Light Coyver,name_4,Light Nibbles,451,3,191,5,113,4,126,1,84,2,101,2,94,screenshot,Light Coyver,green
+2026-02-28T00:40:02Z,Dark Zephyrgeist,Dark Zephyrgeist,name_4,Dark Poltergust,506,5,207,4,132,4,132,2,87,2,96,2,93,screenshot,Dark Zephyrgeist,green
+2026-02-28T00:40:26Z,Lundevour,Lundevour,name_4,Babakku,573,3,180,1,79,5,121,1,85,3,108,4,135,screenshot,Lundevour,green
+2026-02-28T00:41:51Z,Glidengale,Glidengale,name_4,Breezycheeks,33,3,188,3,101,3,104,1,86,5,125,1,80,screenshot,Glidengale,green
+2026-02-28T00:42:17Z,Cthulith,Cthulith,name_4,Luvcraft,627,3,189,5,117,5,122,1,83,3,103,3,104,screenshot,Cthulith,green
+2026-02-28T00:42:40Z,Ectyros,Ectyros,name_4,Whispen,607,2,183,5,117,5,110,1,89,2,94,2,90,screenshot,Ectyros,green
+2026-02-28T00:43:10Z,Egghead,Egghead,name_4,Brainzer,582,2,177,1,86,5,114,1,80,3,108,5,117,screenshot,Egghead,green
+2026-02-28T00:43:36Z,Clawsteroid,Clawsteroid,name_4,Smolderfry,574,5,196,2,103,2,99,5,122,3,98,3,104,screenshot,Clawsteroid,green
+2026-02-28T00:44:05Z,Lycanimbus,Lycanimbus,name_4,Lambolt,571,3,196,1,81,2,92,5,114,3,109,3,104,screenshot,Lycanimbus,green
+2026-02-28T00:44:31Z,Coalrus,Coalrus,name_4,Rudy,555,3,189,2,90,2,97,5,119,3,111,5,114,screenshot,Coalrus,green
+2026-02-28T00:45:55Z,Sol,Sol,name,Sol,541,3,200,3,102,3,107,1,81,3,101,3,102,screenshot,Sol,green
+2026-02-28T00:46:19Z,Foil Primordius,Foil Primordius,name_4,Foil Fossillia,227,3,192,1,88,3,102,5,114,3,109,5,114,screenshot,Foil Primordius,green
+2026-02-28T00:46:47Z,Incineron,Incineron,name_4,Slithero,102,2,166,1,81,3,108,2,91,3,114,5,122,screenshot,Incineron,green
+2026-02-28T00:47:14Z,Foil Antennious,Foil Antennious,name_4,Foil Luna,540,3,196,3,110,3,108,2,98,5,109,3,105,screenshot,Foil Antennious,green
+2026-02-28T00:47:40Z,Dark Gazaereal,Dark Gazaereal,name_4,Dark Flutterpat,536,5,199,1,70,5,116,1,88,3,102,5,117,screenshot,Dark Gazaereal,red
