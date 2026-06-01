@@ -114,3 +114,4 @@ PY
 ## Notes
 
 This is an educational reverse-engineering and simulation project. Miscrits names, descriptions, and source game data belong to their respective owners. The MIT license in this repository applies only to the original project code.
+# miscrits-ai
